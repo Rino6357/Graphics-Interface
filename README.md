@@ -1,6 +1,6 @@
 # Graphics Interface & 2D Game Engine (C++ / SFML 3)
 
-A lightweight **C++ and SFML 3** UI framework that grew organically from a single button class into a **scene-stack 2D game engine**, built to learn graphical programming from first principles and put to work powering a custom pixel-art **Extreme Tic-Tac-Toe** game (on the [`Extreme-Tic-Tac-Toe`](https://github.com/Rino6357/Graphics-Interface/tree/Extreme-Tic-Tac-Toe) branch).
+A lightweight **C++ and SFML 3** UI framework that grew organically from a single button class into a **scene-stack 2D game engine**, built to learn graphical programming from first principles and put to work powering a pixel-art **Extreme Tic-Tac-Toe** game (with custom sprites drawn by Rami Farran, on the [`Extreme-Tic-Tac-Toe`](https://github.com/Rino6357/Graphics-Interface/tree/Extreme-Tic-Tac-Toe) branch).
 
 | Start Menu | 9×9 Play Scene | Zoomed Sub-Grid Scene |
 | :---: | :---: | :---: |
